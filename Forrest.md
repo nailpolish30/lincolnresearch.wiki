@@ -1,1 +1,1 @@
-[[J. K. C.]] (Joseph K. C. Forrest, longtime Chicago newspaperman)
+[[J. K. C. Forrest]] (Joseph K. C. Forrest, longtime Chicago newspaperman)
